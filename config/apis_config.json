@@ -1,0 +1,44 @@
+[
+  {
+    "active": false,
+    "apiKey": "sk-*****",
+    "baseUrl": "https://api.openai.com/v1",
+    "id": "1",
+    "name": "OpenAI官方",
+    "type": "openai"
+  },
+  {
+    "active": false,
+    "apiKey": "",
+    "baseUrl": "http://localhost:8080/api",
+    "id": "2",
+    "name": "本地Sakura",
+    "type": "sakura"
+  },
+  {
+    "active": false,
+    "apiKey": "AIza*****",
+    "baseUrl": "https://generativelanguage.googleapis.com/v1beta",
+    "id": "3",
+    "name": "Google Gemini",
+    "type": "google"
+  },
+  {
+    "active": true,
+    "apiKey": "sk-249cac2474874b8b9abfedf4c0990b93",
+    "baseUrl": "https://api.deepseek.com",
+    "id": "1755528680615",
+    "modelname": "deepseek-chat",
+    "name": "deepseek",
+    "type": "openai"
+  },
+  {
+    "active": false,
+    "apiKey": "",
+    "baseUrl": "http://localhost:11434/v1",
+    "id": "1755528680616",
+    "modelname": "qwen3:4b",
+    "name": "qween-4b",
+    "type": "openai"
+  }
+]

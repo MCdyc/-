@@ -1,0 +1,7 @@
+{
+  "settings": {
+    "prompt": "严格按照输入行数翻译，不得拆分或合并行。\n",
+    "sourceLanguage": "en",
+    "targetLanguage": "zh"
+  }
+}

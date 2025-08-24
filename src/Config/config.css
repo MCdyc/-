@@ -1,0 +1,6 @@
+.no-cursor {
+    caret-color: transparent; /* 隐藏光标 */
+    /* 或者 */
+    pointer-events: none; /* 禁用鼠标交互，但仍允许选择 */
+    user-select: text; /* 确保文本可以被选择 */
+}

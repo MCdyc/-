@@ -11,3 +11,4 @@ const reportWebVitals = onPerfEntry => {
 };
 
 export default reportWebVitals;
+//这是一个性能监控工具，用于收集和报告Web应用的性能指标。

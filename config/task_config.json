@@ -1,0 +1,6 @@
+{
+  "maxTokens": 512,
+  "concurrentTasks": 4,
+  "requestTimeout": 60,
+  "maxRounds": 10
+}

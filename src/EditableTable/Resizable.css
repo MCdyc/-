@@ -1,0 +1,20 @@
+/* 让 th 支持把手绝对定位 */
+.resizable-th {
+    position: relative;
+    /* 保证把手在单元格右侧可拖拽 */
+    padding-right: 8px;
+    /* 可根据需要微调 */
+}
+
+/* 把手样式，覆盖默认 react-resizable 把手，宽度、鼠标样式 */
+.resizable-handle {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 8px;
+    height: 100%;
+    cursor: col-resize;
+    /* 可选：更明显的可视化 */
+    /* background: rgba(0,0,0,0.06); */
+    z-index: 9;
+}
